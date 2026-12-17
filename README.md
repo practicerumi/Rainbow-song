@@ -1,2 +1,2 @@
 # Rainbow-song
-A repo about songs on rainbow
+A song about rainbows in the key of C major.
